@@ -1529,6 +1529,10 @@ static NSDictionary *YTKACEPlayerDefinition(void) {
             YTKACEToggleDetail(@"Background Audio",
                                @"Keep playing when you leave the app or lock the screen.",
                                YTKACEBackgroundPlaybackKey),
+            YTKACEToggleDetail(@"External Display",
+                               @"On glasses, monitors and TVs connected by cable, show the video alone in full screen "
+                               @"and keep it playing there when you lock the phone.",
+                               YTKACEExternalDisplayKey),
             YTKACEToggleDetail(@"Stop Autoplay Next",
                                @"Do not roll into the next video when one ends.",
                                @"YTKACE.Preference.Playback.AutoplayDisabled"),
